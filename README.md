@@ -57,6 +57,8 @@ flowchart TD
 3. **사회복지사 & 치매안심센터 통합 대시보드**:
    - 관리 어르신 24명의 최근 통화 시각, 인지 점수 추이 그래프, 이상 징후 자동 경보.
 
+> **데모 데이터 안내**: `data/seniors_dataset.json`(앱 내장본 `android/app/src/main/assets/data/seniors_dataset.json`)에 담긴 어르신·보호자·복지사의 이름, 주소, 연락처는 **모두 데모용 가상 데이터**입니다. 실제 인물·주소와 무관합니다.
+
 ---
 
 ## 4. 실행 방법
